@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chop Shop Barbershop | Valdosta, GA</title>
+  <meta name="description" content="Chop Shop Barbershop in Valdosta, GA — premium haircuts, fades, beard trims & hot towel shaves. Book your appointment online today on N Ashley St." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="logo-icon">✂</span>
+        <span class="logo-text">CHOP SHOP</span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#hours">Hours</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#book" class="nav-cta">Book Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <img src="./chopshop_hero.png" alt="Chop Shop Barbershop interior" class="hero-bg" />
+    <div class="hero-content">
+      <p class="hero-eyebrow">Valdosta's Premier Grooming Experience</p>
+      <h1 class="hero-title">WHERE EVERY<br/><span class="accent">CUT COUNTS.</span></h1>
+      <p class="hero-sub">Precision fades · Beard sculpting · Hot towel shaves<br/>2525 N Ashley St, Suite I — Valdosta, GA 31602</p>
+      <div class="hero-actions">
+        <a href="#book" class="btn btn-primary" id="hero-book-btn">Book Appointment</a>
+        <a href="#services" class="btn btn-outline">See Services</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- STRIP -->
+  <div class="strip">
+    <span>✂ HAIRCUTS</span>
+    <span>✂ FADES</span>
+    <span>✂ BEARD TRIMS</span>
+    <span>✂ HOT TOWEL SHAVES</span>
+    <span>✂ KIDS CUTS</span>
+    <span>✂ DESIGNS</span>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">What We Offer</p>
+        <h2 class="section-title">OUR SERVICES</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" id="service-fade">
+          <div class="service-icon">⚡</div>
+          <h3>Bald Fade</h3>
+          <p>Clean, sharp bald fade with precision edge-up for a fresh look that lasts.</p>
+          <div class="service-price">From $25</div>
+        </div>
+        <div class="service-card" id="service-caesar">
+          <div class="service-icon">✂</div>
+          <h3>Even Steven / Caesar</h3>
+          <p>Classic even cut with a defined line, perfect for a clean professional look.</p>
+          <div class="service-price">From $20</div>
+        </div>
+        <div class="service-card" id="service-temp">
+          <div class="service-icon">🔥</div>
+          <h3>Temp Fade</h3>
+          <p>Temple fade with sharp temple lines. Low, mid, or high — your style, your call.</p>
+          <div class="service-price">From $22</div>
+        </div>
+        <div class="service-card" id="service-beard">
+          <div class="service-icon">👑</div>
+          <h3>Beard Trim & Shape</h3>
+          <p>Expert beard sculpting and lineup to complement your haircut perfectly.</p>
+          <div class="service-price">From $15</div>
+        </div>
+        <div class="service-card" id="service-shave">
+          <div class="service-icon">💎</div>
+          <h3>Hot Towel Shave</h3>
+          <p>Premium straight-razor shave with hot towel treatment for the ultimate relaxation.</p>
+          <div class="service-price">From $30</div>
+        </div>
+        <div class="service-card" id="service-design">
+          <div class="service-icon">🎨</div>
+          <h3>Designs & Art</h3>
+          <p>Custom hair designs and artwork cut into your style with precision.</p>
+          <div class="service-price">From $10 add-on</div>
+        </div>
+        <div class="service-card" id="service-kids">
+          <div class="service-icon">⭐</div>
+          <h3>Kids Cuts</h3>
+          <p>Patient, professional cuts for the little ones. Looking fresh at any age.</p>
+          <div class="service-price">From $18</div>
+        </div>
+        <div class="service-card" id="service-undercut">
+          <div class="service-icon">🏆</div>
+          <h3>Undercut</h3>
+          <p>Modern undercut styles with sharp contrast between top and sides.</p>
+          <div class="service-price">From $25</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about-inner">
+      <div class="about-text">
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="section-title">MORE THAN A<br/><span class="accent">HAIRCUT.</span></h2>
+        <p>At Chop Shop Barbershop, we believe every client deserves more than just a trim — they deserve an experience. Located right here in Valdosta on N Ashley Street, we've built a reputation for precision cuts, clean lineups, and real conversations.</p>
+        <p>Whether you're coming in for a fresh fade before a big interview, a hot towel shave for a special occasion, or just your regular maintenance cut, our barbers bring skill and passion to every single appointment.</p>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Happy Clients</span></div>
+          <div class="stat"><span class="stat-num">5★</span><span class="stat-label">Avg. Rating</span></div>
+          <div class="stat"><span class="stat-num">8+</span><span class="stat-label">Service Options</span></div>
+        </div>
+      </div>
+      <div class="about-visual">
+        <div class="about-card">
+          <div class="quote-mark">"</div>
+          <p class="quote-text">Best fade I've ever gotten. The attention to detail is unmatched in Valdosta. This is the only barbershop I'll go to.</p>
+          <div class="quote-author">— Marcus T., Valdosta</div>
+        </div>
+        <div class="about-card mt">
+          <div class="quote-mark">"</div>
+          <p class="quote-text">Came in for a beard trim and left looking like a completely different person. Highly recommend the hot towel shave.</p>
+          <div class="quote-author">— Darius M., Valdosta</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOURS -->
+  <section class="hours" id="hours">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Visit Us</p>
+        <h2 class="section-title">HOURS & LOCATION</h2>
+      </div>
+      <div class="hours-grid">
+        <div class="hours-card">
+          <h3>📅 Business Hours</h3>
+          <div class="hours-list">
+            <div class="hours-row"><span>Monday</span><span>9 AM – 7 PM</span></div>
+            <div class="hours-row"><span>Tuesday</span><span>9 AM – 7 PM</span></div>
+            <div class="hours-row"><span>Wednesday</span><span>9 AM – 7 PM</span></div>
+            <div class="hours-row"><span>Thursday</span><span>9 AM – 7 PM</span></div>
+            <div class="hours-row"><span>Friday</span><span>9 AM – 7 PM</span></div>
+            <div class="hours-row"><span>Saturday</span><span>9 AM – 7 PM</span></div>
+            <div class="hours-row"><span>Sunday</span><span>By Appointment</span></div>
+          </div>
+        </div>
+        <div class="hours-card">
+          <h3>📍 Location</h3>
+          <p class="location-detail">2525 N Ashley St, Suite I<br/>Valdosta, GA 31602</p>
+          <p class="location-detail">📞 <a href="tel:+12295551234">(229) 555-1234</a></p>
+          <p class="location-detail small">Walk-ins welcome. Online booking available for guaranteed time slots.</p>
+          <a href="#book" class="btn btn-primary btn-sm" id="hours-book-btn">Book Online Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOK -->
+  <section class="book" id="book">
+    <div class="container book-inner">
+      <div class="section-header">
+        <p class="section-eyebrow">Ready to Look Fresh?</p>
+        <h2 class="section-title">BOOK YOUR<br/><span class="accent">APPOINTMENT</span></h2>
+        <p class="book-sub">Reserve your seat online — quick, easy, no hassle. Walk-ins also welcome.</p>
+      </div>
+      <form class="book-form" id="bookingForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="book-name">Full Name</label>
+            <input type="text" id="book-name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="book-phone">Phone Number</label>
+            <input type="tel" id="book-phone" placeholder="(229) 000-0000" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="book-service">Service</label>
+            <select id="book-service" required>
+              <option value="">Select a service...</option>
+              <option>Bald Fade</option>
+              <option>Even Steven / Caesar</option>
+              <option>Temp Fade</option>
+              <option>Beard Trim & Shape</option>
+              <option>Hot Towel Shave</option>
+              <option>Kids Cut</option>
+              <option>Undercut</option>
+              <option>Design Add-On</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="book-date">Preferred Date</label>
+            <input type="date" id="book-date" required />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" id="submit-booking-btn">Request Appointment ✂</button>
+        <p class="form-note">We'll confirm your appointment via phone within 1 hour.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">✂</span>
+        <span class="logo-text">CHOP SHOP</span>
+        <p>Valdosta's premier barbershop experience.<br/>2525 N Ashley St, Suite I — Valdosta, GA 31602</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#hours">Hours</a>
+        <a href="#book">Book Now</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>📞 (229) 555-1234</p>
+        <p>📍 2525 N Ashley St, Suite I, Valdosta, GA 31602</p>
+        <div class="social-links">
+          <a href="#" class="social-btn" id="fb-link">Facebook</a>
+          <a href="#" class="social-btn" id="booksy-link">Booksy</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Chop Shop Barbershop · Valdosta, GA · All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
