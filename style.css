@@ -36,11 +36,12 @@ body {
 .navbar {
   position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
   padding: 1.2rem 0;
-  background: transparent;
+  background: rgba(13,13,13,0.85);
+  backdrop-filter: blur(8px);
   transition: background var(--transition), box-shadow var(--transition);
 }
 .navbar.scrolled {
-  background: rgba(13,13,13,0.97);
+  background: rgba(13,13,13,0.98);
   box-shadow: 0 2px 20px rgba(0,0,0,0.5);
 }
 .nav-inner {
